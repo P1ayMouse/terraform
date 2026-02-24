@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/*
+**/terraform.tfstate
+**/terraform.tfstate.*
+**/crash.log
+**/override.tf
+**/override.tf.json
+**/*_override.tf
+**/*_override.tf.json
+
+# Local tfvars with secrets
+**/*.auto.tfvars
+**/terraform.tfvars
+
+# Local backend state dir used by this project
+infra/state/
